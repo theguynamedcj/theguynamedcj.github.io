@@ -194,7 +194,8 @@ section ul li {
 }
 
 main section h2,
-p {
+p,
+h4{
     color: #e6e1de;
 }
 
@@ -303,4 +304,26 @@ p {
 
 #friends a:hover::after {
     width: 100%;
+}
+
+#quote {
+    width:500px;
+    background-color: #1e1e1e;
+    border-radius: 15px;
+    float: right;
+    margin-top: 10px;
+    margin-right: 50px;
+    border: 2px solid #e6e1de;
+    font-size: 15px;
+    font-family:
+        JetBrains Mono,
+        monospace;
+    font-style: italic;
+}
+
+#quote h3,
+h4{
+    margin-top: 10px;
+    color:#e6e1de;
+    text-align: center;
 }
