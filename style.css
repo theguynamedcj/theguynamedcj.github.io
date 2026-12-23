@@ -306,6 +306,12 @@ p {
     width: 100%;
 }
 
+#quote p {
+    font-family:
+        JetBrains Mono,
+        monospace;
+}
+
 #quote {
     width:500px;
     background-color: #1e1e1e;
@@ -313,17 +319,17 @@ p {
     float: right;
     margin-top: 10px;
     margin-right: 50px;
+    text-align: center;
     border: 2px solid #e6e1de;
     font-size: 15px;
+}
+
+#quote h3{
+    margin-top: 10px;
+    color:#e6e1de;
+    text-align: center;
     font-family:
         JetBrains Mono,
         monospace;
     font-style: italic;
-}
-
-#quote h3,
-h4{
-    margin-top: 10px;
-    color:#e6e1de;
-    text-align: center;
 }
